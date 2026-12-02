@@ -1,0 +1,1165 @@
+{
+  "name": "Bulgaria",
+  "slug": "bulgaria",
+  "iso2": "BG",
+  "accent": "#00966E",
+  "capital": "Sofia",
+  "officialName": "Republic of Bulgaria",
+  "tagline": "Sofia files of the Radev government, sworn in May 2026, from the lichna karta to healthcare",
+  "population": "~6.4 million (2025 estimate)",
+  "departmentsOnline": 18,
+  "languages": [
+    "Bulgarian"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "The cabinet was sworn on 8 May 2026 after Radev left the presidency",
+    "Healthcare and education and science are named ministers in that list",
+    "Sofia City and Sofia Province are different oblasts"
+  ],
+  "priorityServices": [
+    "ministry-of-healthcare",
+    "ministry-of-education-and-science",
+    "ministry-of-finance",
+    "ministry-of-economy-investments-and-industry",
+    "ministry-of-the-interior",
+    "ministry-of-defense"
+  ],
+  "nationalFocus": "Radev's Sofia cabinet of 8 May 2026: the lichna karta, the National Revenue Agency, and healthcare.",
+  "geo": {
+    "levels": [
+      "Oblast",
+      "Municipality",
+      "Settlement"
+    ],
+    "regions": [
+      {
+        "name": "Sofia City",
+        "districts": [
+          {
+            "name": "Sredets",
+            "areas": [
+              "Sredets",
+              "Mladost"
+            ]
+          },
+          {
+            "name": "Mladost",
+            "areas": [
+              "Mladost",
+              "Sredets"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sofia Province",
+        "districts": [
+          {
+            "name": "Samokov",
+            "areas": [
+              "Samokov",
+              "Botevgrad"
+            ]
+          },
+          {
+            "name": "Botevgrad",
+            "areas": [
+              "Botevgrad",
+              "Samokov"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Plovdiv",
+        "districts": [
+          {
+            "name": "Plovdiv",
+            "areas": [
+              "Plovdiv",
+              "Asenovgrad"
+            ]
+          },
+          {
+            "name": "Asenovgrad",
+            "areas": [
+              "Asenovgrad",
+              "Plovdiv"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Varna",
+        "districts": [
+          {
+            "name": "Varna",
+            "areas": [
+              "Varna",
+              "Devnya"
+            ]
+          },
+          {
+            "name": "Devnya",
+            "areas": [
+              "Devnya",
+              "Varna"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Burgas",
+        "districts": [
+          {
+            "name": "Burgas",
+            "areas": [
+              "Burgas",
+              "Nesebar"
+            ]
+          },
+          {
+            "name": "Nesebar",
+            "areas": [
+              "Nesebar",
+              "Burgas"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ruse",
+        "districts": [
+          {
+            "name": "Ruse",
+            "areas": [
+              "Ruse",
+              "Byala"
+            ]
+          },
+          {
+            "name": "Byala",
+            "areas": [
+              "Byala",
+              "Ruse"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stara Zagora",
+        "districts": [
+          {
+            "name": "Stara Zagora",
+            "areas": [
+              "Stara Zagora",
+              "Kazanlak"
+            ]
+          },
+          {
+            "name": "Kazanlak",
+            "areas": [
+              "Kazanlak",
+              "Stara Zagora"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pleven",
+        "districts": [
+          {
+            "name": "Pleven",
+            "areas": [
+              "Pleven",
+              "Cherven Bryag"
+            ]
+          },
+          {
+            "name": "Cherven Bryag",
+            "areas": [
+              "Cherven Bryag",
+              "Pleven"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Blagoevgrad",
+        "districts": [
+          {
+            "name": "Blagoevgrad",
+            "areas": [
+              "Blagoevgrad",
+              "Sandanski"
+            ]
+          },
+          {
+            "name": "Sandanski",
+            "areas": [
+              "Sandanski",
+              "Blagoevgrad"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Veliko Tarnovo",
+        "districts": [
+          {
+            "name": "Veliko Tarnovo",
+            "areas": [
+              "Veliko Tarnovo",
+              "Gorna Oryahovitsa"
+            ]
+          },
+          {
+            "name": "Gorna Oryahovitsa",
+            "areas": [
+              "Gorna Oryahovitsa",
+              "Veliko Tarnovo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shumen",
+        "districts": [
+          {
+            "name": "Shumen",
+            "areas": [
+              "Shumen",
+              "Novi Pazar"
+            ]
+          },
+          {
+            "name": "Novi Pazar",
+            "areas": [
+              "Novi Pazar",
+              "Shumen"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Smolyan",
+        "districts": [
+          {
+            "name": "Smolyan",
+            "areas": [
+              "Smolyan",
+              "Chepelare"
+            ]
+          },
+          {
+            "name": "Chepelare",
+            "areas": [
+              "Chepelare",
+              "Smolyan"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state. The prime minister leads a cabinet that needs the National Assembly's confidence. Rumen Radev moved from the presidency to the premiership in 2026.",
+  "executive": "Verified 2 December 2026: President Iliana Iotova; Prime Minister Rumen Radev, whose government was sworn on 8 May 2026 as a Progressive Bulgaria majority. Galab Donev is deputy prime minister and finance minister. Katya Ivkova holds healthcare. Georgi Vulchev holds education and science.",
+  "repoDescription": "Bulgaria portal for Rumen Radev's cabinet, sworn in Sofia on 8 May 2026: the lichna karta and the healthcare ministry. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Radev_government",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-healthcare",
+      "name": "Ministry of Healthcare",
+      "description": "Katya Ivkova has held healthcare since 8 May 2026. The NHIF card is what the clinic asks for.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "NHIF card query",
+          "description": "NHIF card query is filed with Ministry of Healthcare. Katya Ivkova has held healthcare since 8 May 2026. The NHIF card is what the clinic asks for."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Hospital referral is filed with Ministry of Healthcare. Katya Ivkova has held healthcare since 8 May 2026. The NHIF card is what the clinic asks for."
+        },
+        {
+          "name": "Vaccination certificate",
+          "description": "Vaccination certificate is filed with Ministry of Healthcare. Katya Ivkova has held healthcare since 8 May 2026. The NHIF card is what the clinic asks for."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the NHIF card query file, so Ministry of Healthcare sends the applicant back.",
+        "Hospital referral slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination certificate was issued without the stamp Ministry of Healthcare requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Healthcare will not open a NHIF card query file from a phone photo alone.",
+        "Keep the stamped receipt for Hospital referral with the lichna karta until Ministry of Healthcare marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NHIF card query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for NHIF card query",
+              "body": "Katya Ivkova has held healthcare since 8 May 2026. The NHIF card is what the clinic asks for. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the NHIF card query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the NHIF card query receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education-and-science",
+      "name": "Ministry of Education and Science",
+      "description": "Georgi Vulchev has held education and science since 8 May 2026. The state matriculation exam is this desk.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "School enrolment",
+          "description": "School enrolment is filed with Ministry of Education and Science. Georgi Vulchev has held education and science since 8 May 2026. The state matriculation exam is this desk."
+        },
+        {
+          "name": "Matriculation certificate",
+          "description": "Matriculation certificate is filed with Ministry of Education and Science. Georgi Vulchev has held education and science since 8 May 2026. The state matriculation exam is this desk."
+        },
+        {
+          "name": "Teacher appointment",
+          "description": "Teacher appointment is filed with Ministry of Education and Science. Georgi Vulchev has held education and science since 8 May 2026. The state matriculation exam is this desk."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the School enrolment file, so Ministry of Education and Science sends the applicant back.",
+        "Matriculation certificate slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher appointment was issued without the stamp Ministry of Education and Science requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Education and Science will not open a School enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Matriculation certificate with the lichna karta until Ministry of Education and Science marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for School enrolment",
+              "body": "Georgi Vulchev has held education and science since 8 May 2026. The state matriculation exam is this desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the School enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the School enrolment receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Galab Donev is deputy prime minister and finance minister. The National Revenue Agency collects tax.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "NRA tax return",
+          "description": "NRA tax return is filed with Ministry of Finance. Galab Donev is deputy prime minister and finance minister. The National Revenue Agency collects tax."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Finance. Galab Donev is deputy prime minister and finance minister. The National Revenue Agency collects tax."
+        },
+        {
+          "name": "Tax clearance",
+          "description": "Tax clearance is filed with Ministry of Finance. Galab Donev is deputy prime minister and finance minister. The National Revenue Agency collects tax."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the NRA tax return file, so Ministry of Finance sends the applicant back.",
+        "Customs declaration slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tax clearance was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Finance will not open a NRA tax return file from a phone photo alone.",
+        "Keep the stamped receipt for Customs declaration with the lichna karta until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NRA tax return",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for NRA tax return",
+              "body": "Galab Donev is deputy prime minister and finance minister. The National Revenue Agency collects tax. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the NRA tax return form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the NRA tax return receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economy-investments-and-industry",
+      "name": "Ministry of Economy, Investments and Industry",
+      "description": "Aleksandur Pulev holds economy, investments, and industry. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Factory",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Business registration",
+          "description": "Business registration is filed with Ministry of Economy, Investments and Industry. Aleksandur Pulev holds economy, investments, and industry. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Investment certificate",
+          "description": "Investment certificate is filed with Ministry of Economy, Investments and Industry. Aleksandur Pulev holds economy, investments, and industry. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Industrial licence",
+          "description": "Industrial licence is filed with Ministry of Economy, Investments and Industry. Aleksandur Pulev holds economy, investments, and industry. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Business registration file, so Ministry of Economy, Investments and Industry sends the applicant back.",
+        "Investment certificate slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Industrial licence was issued without the stamp Ministry of Economy, Investments and Industry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Economy, Investments and Industry will not open a Business registration file from a phone photo alone.",
+        "Keep the stamped receipt for Investment certificate with the lichna karta until Ministry of Economy, Investments and Industry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Business registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Business registration",
+              "body": "Aleksandur Pulev holds economy, investments, and industry. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Business registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Business registration receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-interior",
+      "name": "Ministry of the Interior",
+      "description": "Ivan Demerdzhiev holds the interior. The lichna karta and the police certificate start here.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Lichna karta",
+          "description": "Lichna karta is filed with Ministry of the Interior. Ivan Demerdzhiev holds the interior. The lichna karta and the police certificate start here."
+        },
+        {
+          "name": "Passport",
+          "description": "Passport is filed with Ministry of the Interior. Ivan Demerdzhiev holds the interior. The lichna karta and the police certificate start here."
+        },
+        {
+          "name": "Police clearance",
+          "description": "Police clearance is filed with Ministry of the Interior. Ivan Demerdzhiev holds the interior. The lichna karta and the police certificate start here."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Lichna karta file, so Ministry of the Interior sends the applicant back.",
+        "Passport slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Police clearance was issued without the stamp Ministry of the Interior requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of the Interior will not open a Lichna karta file from a phone photo alone.",
+        "Keep the stamped receipt for Passport with the lichna karta until Ministry of the Interior marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Lichna karta",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Lichna karta",
+              "body": "Ivan Demerdzhiev holds the interior. The lichna karta and the police certificate start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Lichna karta form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Lichna karta receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defense",
+      "name": "Ministry of Defense",
+      "description": "Dimitar Stoyanov holds defence. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Military service card",
+          "description": "Military service card is filed with Ministry of Defense. Dimitar Stoyanov holds defence. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of Defense. Dimitar Stoyanov holds defence. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Veteran note",
+          "description": "Veteran note is filed with Ministry of Defense. Dimitar Stoyanov holds defence. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Military service card file, so Ministry of Defense sends the applicant back.",
+        "Defence clearance slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Veteran note was issued without the stamp Ministry of Defense requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Defense will not open a Military service card file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the lichna karta until Ministry of Defense marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service card",
+              "body": "Dimitar Stoyanov holds defence. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Military service card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service card receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Velislava Petrova-Chamova holds foreign affairs. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs. Velislava Petrova-Chamova holds foreign affairs. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is filed with Ministry of Foreign Affairs. Velislava Petrova-Chamova holds foreign affairs. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Visa note",
+          "description": "Visa note is filed with Ministry of Foreign Affairs. Velislava Petrova-Chamova holds foreign affairs. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Consular registration file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Document legalisation slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Visa note was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Foreign Affairs will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Document legalisation with the lichna karta until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "Velislava Petrova-Chamova holds foreign affairs. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "description": "Nikolay Naydenov holds justice. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Criminal record",
+          "description": "Criminal record is filed with Ministry of Justice. Nikolay Naydenov holds justice. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Court copy",
+          "description": "Court copy is filed with Ministry of Justice. Nikolay Naydenov holds justice. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Notary extract",
+          "description": "Notary extract is filed with Ministry of Justice. Nikolay Naydenov holds justice. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Criminal record file, so Ministry of Justice sends the applicant back.",
+        "Court copy slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Notary extract was issued without the stamp Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Justice will not open a Criminal record file from a phone photo alone.",
+        "Keep the stamped receipt for Court copy with the lichna karta until Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Criminal record",
+              "body": "Nikolay Naydenov holds justice. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Criminal record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Criminal record receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour-and-social-affairs",
+      "name": "Ministry of Labour and Social Affairs",
+      "description": "Nataliya Efremova holds labour and social affairs. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Pension file",
+          "description": "Pension file is filed with Ministry of Labour and Social Affairs. Nataliya Efremova holds labour and social affairs. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is filed with Ministry of Labour and Social Affairs. Nataliya Efremova holds labour and social affairs. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Social assistance",
+          "description": "Social assistance is filed with Ministry of Labour and Social Affairs. Nataliya Efremova holds labour and social affairs. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Pension file file, so Ministry of Labour and Social Affairs sends the applicant back.",
+        "Labour complaint slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Social assistance was issued without the stamp Ministry of Labour and Social Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Labour and Social Affairs will not open a Pension file file from a phone photo alone.",
+        "Keep the stamped receipt for Labour complaint with the lichna karta until Ministry of Labour and Social Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pension file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Pension file",
+              "body": "Nataliya Efremova holds labour and social affairs. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Pension file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Pension file receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-innovation-and-digital-transformation",
+      "name": "Ministry of Innovation and Digital Transformation",
+      "description": "Ivan Vassilev holds innovation and digital transformation. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Radio",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "e-government account",
+          "description": "e-government account is filed with Ministry of Innovation and Digital Transformation. Ivan Vassilev holds innovation and digital transformation. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Digital service complaint",
+          "description": "Digital service complaint is filed with Ministry of Innovation and Digital Transformation. Ivan Vassilev holds innovation and digital transformation. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Innovation grant",
+          "description": "Innovation grant is filed with Ministry of Innovation and Digital Transformation. Ivan Vassilev holds innovation and digital transformation. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the e-government account file, so Ministry of Innovation and Digital Transformation sends the applicant back.",
+        "Digital service complaint slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Innovation grant was issued without the stamp Ministry of Innovation and Digital Transformation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Innovation and Digital Transformation will not open a e-government account file from a phone photo alone.",
+        "Keep the stamped receipt for Digital service complaint with the lichna karta until Ministry of Innovation and Digital Transformation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File e-government account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for e-government account",
+              "body": "Ivan Vassilev holds innovation and digital transformation. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the e-government account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the e-government account receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-regional-development-and-public-works",
+      "name": "Ministry of Regional Development and Public Works",
+      "description": "Ivan Shishkov holds regional development and public works. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Building2",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Building permit",
+          "description": "Building permit is filed with Ministry of Regional Development and Public Works. Ivan Shishkov holds regional development and public works. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Road report",
+          "description": "Road report is filed with Ministry of Regional Development and Public Works. Ivan Shishkov holds regional development and public works. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Regional project query",
+          "description": "Regional project query is filed with Ministry of Regional Development and Public Works. Ivan Shishkov holds regional development and public works. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Building permit file, so Ministry of Regional Development and Public Works sends the applicant back.",
+        "Road report slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Regional project query was issued without the stamp Ministry of Regional Development and Public Works requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Regional Development and Public Works will not open a Building permit file from a phone photo alone.",
+        "Keep the stamped receipt for Road report with the lichna karta until Ministry of Regional Development and Public Works marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Building permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Building permit",
+              "body": "Ivan Shishkov holds regional development and public works. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Building permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Building permit receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-energy",
+      "name": "Ministry of Energy",
+      "description": "Iva Petrova holds energy. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Electricity account",
+          "description": "Electricity account is filed with Ministry of Energy. Iva Petrova holds energy. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Gas connection",
+          "description": "Gas connection is filed with Ministry of Energy. Iva Petrova holds energy. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Energy permit",
+          "description": "Energy permit is filed with Ministry of Energy. Iva Petrova holds energy. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Electricity account file, so Ministry of Energy sends the applicant back.",
+        "Gas connection slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Energy permit was issued without the stamp Ministry of Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Energy will not open a Electricity account file from a phone photo alone.",
+        "Keep the stamped receipt for Gas connection with the lichna karta until Ministry of Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Electricity account",
+              "body": "Iva Petrova holds energy. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Electricity account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Electricity account receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport-and-communications",
+      "name": "Ministry of Transport and Communications",
+      "description": "Georgi Peev holds transport and communications. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Train",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is filed with Ministry of Transport and Communications. Georgi Peev holds transport and communications. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Railway complaint",
+          "description": "Railway complaint is filed with Ministry of Transport and Communications. Georgi Peev holds transport and communications. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Telecom licence",
+          "description": "Telecom licence is filed with Ministry of Transport and Communications. Georgi Peev holds transport and communications. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Driving licence file, so Ministry of Transport and Communications sends the applicant back.",
+        "Railway complaint slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Telecom licence was issued without the stamp Ministry of Transport and Communications requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Transport and Communications will not open a Driving licence file from a phone photo alone.",
+        "Keep the stamped receipt for Railway complaint with the lichna karta until Ministry of Transport and Communications marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driving licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Driving licence",
+              "body": "Georgi Peev holds transport and communications. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Driving licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Driving licence receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-and-food",
+      "name": "Ministry of Agriculture and Food",
+      "description": "Plamen Abrovski holds agriculture and food. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is filed with Ministry of Agriculture and Food. Plamen Abrovski holds agriculture and food. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Food safety certificate",
+          "description": "Food safety certificate is filed with Ministry of Agriculture and Food. Plamen Abrovski holds agriculture and food. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Subsidy file",
+          "description": "Subsidy file is filed with Ministry of Agriculture and Food. Plamen Abrovski holds agriculture and food. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Farmer registration file, so Ministry of Agriculture and Food sends the applicant back.",
+        "Food safety certificate slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Subsidy file was issued without the stamp Ministry of Agriculture and Food requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Agriculture and Food will not open a Farmer registration file from a phone photo alone.",
+        "Keep the stamped receipt for Food safety certificate with the lichna karta until Ministry of Agriculture and Food marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farmer registration",
+              "body": "Plamen Abrovski holds agriculture and food. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Farmer registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farmer registration receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment-and-water",
+      "name": "Ministry of Environment and Water",
+      "description": "Rositsa Karamfilova holds environment and water. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Leaf",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is filed with Ministry of Environment and Water. Rositsa Karamfilova holds environment and water. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Water right",
+          "description": "Water right is filed with Ministry of Environment and Water. Rositsa Karamfilova holds environment and water. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Waste complaint",
+          "description": "Waste complaint is filed with Ministry of Environment and Water. Rositsa Karamfilova holds environment and water. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Environmental permit file, so Ministry of Environment and Water sends the applicant back.",
+        "Water right slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Waste complaint was issued without the stamp Ministry of Environment and Water requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Environment and Water will not open a Environmental permit file from a phone photo alone.",
+        "Keep the stamped receipt for Water right with the lichna karta until Ministry of Environment and Water marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental permit",
+              "body": "Rositsa Karamfilova holds environment and water. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Environmental permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental permit receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-culture",
+      "name": "Ministry of Culture",
+      "description": "Evtim Miloshev holds culture. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Landmark",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Heritage permit",
+          "description": "Heritage permit is filed with Ministry of Culture. Evtim Miloshev holds culture. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Cultural grant",
+          "description": "Cultural grant is filed with Ministry of Culture. Evtim Miloshev holds culture. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Event licence",
+          "description": "Event licence is filed with Ministry of Culture. Evtim Miloshev holds culture. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Heritage permit file, so Ministry of Culture sends the applicant back.",
+        "Cultural grant slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Event licence was issued without the stamp Ministry of Culture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Culture will not open a Heritage permit file from a phone photo alone.",
+        "Keep the stamped receipt for Cultural grant with the lichna karta until Ministry of Culture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Heritage permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Heritage permit",
+              "body": "Evtim Miloshev holds culture. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Heritage permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Heritage permit receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-tourism",
+      "name": "Ministry of Tourism",
+      "description": "Ilin Dimitrov holds tourism. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Plane",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Hotel categorisation",
+          "description": "Hotel categorisation is filed with Ministry of Tourism. Ilin Dimitrov holds tourism. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Tour operator registration",
+          "description": "Tour operator registration is filed with Ministry of Tourism. Ilin Dimitrov holds tourism. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Resort permit",
+          "description": "Resort permit is filed with Ministry of Tourism. Ilin Dimitrov holds tourism. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Hotel categorisation file, so Ministry of Tourism sends the applicant back.",
+        "Tour operator registration slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Resort permit was issued without the stamp Ministry of Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Tourism will not open a Hotel categorisation file from a phone photo alone.",
+        "Keep the stamped receipt for Tour operator registration with the lichna karta until Ministry of Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hotel categorisation",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Hotel categorisation",
+              "body": "Ilin Dimitrov holds tourism. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Hotel categorisation form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Hotel categorisation receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-youth-and-sport",
+      "name": "Ministry of Youth and Sport",
+      "description": "Encho Keryazov holds youth and sport. Residents open the file in Sofia and must show the lichna karta.",
+      "icon": "Users",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Federation recognition",
+          "description": "Federation recognition is filed with Ministry of Youth and Sport. Encho Keryazov holds youth and sport. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Youth programme",
+          "description": "Youth programme is filed with Ministry of Youth and Sport. Encho Keryazov holds youth and sport. Residents open the file in Sofia and must show the lichna karta."
+        },
+        {
+          "name": "Sports event permit",
+          "description": "Sports event permit is filed with Ministry of Youth and Sport. Encho Keryazov holds youth and sport. Residents open the file in Sofia and must show the lichna karta."
+        }
+      ],
+      "commonIssues": [
+        "The lichna karta spelling does not match the Federation recognition file, so Ministry of Youth and Sport sends the applicant back.",
+        "Youth programme slots in Sofia fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Sports event permit was issued without the stamp Ministry of Youth and Sport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original lichna karta. Ministry of Youth and Sport will not open a Federation recognition file from a phone photo alone.",
+        "Keep the stamped receipt for Youth programme with the lichna karta until Ministry of Youth and Sport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Federation recognition",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Federation recognition",
+              "body": "Encho Keryazov holds youth and sport. Residents open the file in Sofia and must show the lichna karta. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the lichna karta to the form",
+              "body": "The name and number on the lichna karta must match the Federation recognition form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Federation recognition receipt before you leave Sofia. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
